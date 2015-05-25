@@ -9,7 +9,7 @@ Couchbaseの管理画面にログインして、Viewsタグをクリックしま
 そこから、Create Development View をクリックします。
 ここに Design Document Name: dev_beer として View Name: by_name というMapViewを作成します。
 
-![createView](wiki/images/createView.png)
+![createView](wiki/images/createView.PNG)
 
 MapView の VIEW CODEの中身はシンプルには、名前だけにします。
 
@@ -22,7 +22,7 @@ function (doc, meta) {
 ```
 SaveしてShowResultsで結果を確認します。
 
-![showResults](wiki/images/showResults.png)
+![showResults](wiki/images/showResults.PNG)
 
 
 ## beer.php の説明
